@@ -2,7 +2,7 @@
 
 👋 Hi, I'm Ibrahim Soliman, a backend software engineer from Cairo, Egypt. I design and build robust, maintainable systems with Java and the Spring ecosystem.
 
-🧠 I care about clean fundamentals: OOP, SOLID principles, design patterns, and data structures and algorithms. I also enjoy competitive programming, and I took part in the ICPC Egyptian Collegiate Programming Contest 2025.
+🧠 I care about clean fundamentals: OOP, SOLID principles, design patterns, and data structures and algorithms. I also enjoy competitive programming, and I took part in the ICPC Egyptian Collegiate Programming Contest 2023-2025.
 
 🖥️ Outside of code, I'm a hardware nerd. I follow every new CPU, GPU, RAM, and server-tech launch, and I like writing software that makes good use of the machine it runs on.
 
